@@ -1,0 +1,79 @@
+{
+  "prediction": {
+    "rank": 1,
+    "alpha": 0.01,
+    "scale": 0.01,
+    "learning_rate": 5e-05,
+    "decision": "Keep rank 1 and scale 0.01; match Day 56's learning rate and update budget.",
+    "answer_loss_improvement_nats_per_token": [
+      0.0,
+      0.2
+    ],
+    "expected_comparison": "LoRA's best answer loss will remain above the full fine-tune's.",
+    "checkpoint_selection": "Lowest validation answer_loss among completed epochs."
+  },
+  "initial": {
+    "val_loss": 5.669767753929612,
+    "answer_loss": 3.3286197820358727,
+    "end_loss": 15.561117935180665,
+    "end_accuracy_pct": 0.0
+  },
+  "lora": {
+    "epoch": 5,
+    "val_loss": 5.666530043314519,
+    "answer_loss": 3.325470106136164,
+    "end_loss": 15.557508277893067,
+    "end_accuracy_pct": 0.0,
+    "stop_rate_pct": 0.0
+  },
+  "day56_full": {
+    "epoch": 2,
+    "train_loss": 2.487302127620603,
+    "val_loss": 1.893821862325714,
+    "answer_loss": 1.4990848338110208,
+    "end_loss": 3.561585807800293,
+    "end_accuracy_pct": 85.0,
+    "stop_rate_pct": null
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "val_loss": 5.6696585696279715,
+      "answer_loss": 3.3285144151315182,
+      "end_loss": 15.560992622375489,
+      "end_accuracy_pct": 0.0
+    },
+    {
+      "epoch": 2,
+      "val_loss": 5.669355000035044,
+      "answer_loss": 3.3282198482716576,
+      "end_loss": 15.56065101623535,
+      "end_accuracy_pct": 0.0
+    },
+    {
+      "epoch": 3,
+      "val_loss": 5.668745013515345,
+      "answer_loss": 3.3276179838462694,
+      "end_loss": 15.560006713867187,
+      "end_accuracy_pct": 0.0
+    },
+    {
+      "epoch": 4,
+      "val_loss": 5.667747826097115,
+      "answer_loss": 3.3266402024489183,
+      "end_loss": 15.558927536010742,
+      "end_accuracy_pct": 0.0
+    },
+    {
+      "epoch": 5,
+      "val_loss": 5.666530043314519,
+      "answer_loss": 3.325470106136164,
+      "end_loss": 15.557508277893067,
+      "end_accuracy_pct": 0.0,
+      "stop_rate_pct": 0.0
+    }
+  ],
+  "answer_loss_improvement": 0.003149675899708715,
+  "lora_fact_output": "\nThe capital of Pakistan is Karachi.\nThe capital of Pakistan is Lahore.\nThe capital of Pakistan is Islamabad.\nThe capital of Pakistan is Islamabad.\nThe capital of Pakistan is Islamabad",
+  "lora_fact_stopped": false
+}

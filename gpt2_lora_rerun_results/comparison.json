@@ -1,0 +1,129 @@
+{
+  "prediction": {
+    "rank": 1,
+    "alpha": 1,
+    "scale": 1.0,
+    "learning_rate": 0.001,
+    "chat_token_rows": "Trainable via one shared input/output row update; all original vocabulary rows frozen.",
+    "answer_loss_improvement_nats_per_token": [
+      0.3,
+      1.0
+    ],
+    "best_end_loss_nats_per_token": [
+      1.0,
+      4.0
+    ],
+    "validation_stop_rate_pct": [
+      25.0,
+      60.0
+    ],
+    "stop_rate_denominator": 40,
+    "checkpoint_selection": "Lowest validation answer_loss among completed epochs."
+  },
+  "initial": {
+    "val_loss": 5.669767753929612,
+    "answer_loss": 3.3286197820358727,
+    "end_loss": 15.561117935180665,
+    "end_accuracy_pct": 0.0
+  },
+  "lora": {
+    "epoch": 5,
+    "train_seconds": 30.600371300000006,
+    "val_loss": 1.2725929479564777,
+    "answer_loss": 1.5470340435321515,
+    "end_loss": 0.11307931914925576,
+    "end_accuracy_pct": 97.5,
+    "stop_rate_pct": 100.0
+  },
+  "day56_full": {
+    "epoch": 2,
+    "train_loss": 2.487302127620603,
+    "val_loss": 1.893821862325714,
+    "answer_loss": 1.4990848338110208,
+    "end_loss": 3.561585807800293,
+    "end_accuracy_pct": 85.0,
+    "stop_rate_pct": null
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_seconds": 32.012331599999925,
+      "val_loss": 2.155352471547834,
+      "answer_loss": 2.2898917564978967,
+      "end_loss": 1.5869239926338197,
+      "end_accuracy_pct": 75.0
+    },
+    {
+      "epoch": 2,
+      "train_seconds": 31.129165500000454,
+      "val_loss": 1.690211738410749,
+      "answer_loss": 2.0016861639079258,
+      "end_loss": 0.3742322906851768,
+      "end_accuracy_pct": 90.0
+    },
+    {
+      "epoch": 3,
+      "train_seconds": 30.981848400000672,
+      "val_loss": 1.5090540453577725,
+      "answer_loss": 1.8121767664802144,
+      "end_loss": 0.22836054861545563,
+      "end_accuracy_pct": 92.5
+    },
+    {
+      "epoch": 4,
+      "train_seconds": 30.452949099999387,
+      "val_loss": 1.3588494604284114,
+      "answer_loss": 1.6372761246720715,
+      "end_loss": 0.18249680399894713,
+      "end_accuracy_pct": 97.5
+    },
+    {
+      "epoch": 5,
+      "train_seconds": 30.600371300000006,
+      "val_loss": 1.2725929479564777,
+      "answer_loss": 1.5470340435321515,
+      "end_loss": 0.11307931914925576,
+      "end_accuracy_pct": 97.5,
+      "stop_rate_pct": 100.0
+    }
+  ],
+  "answer_loss_improvement": 1.7815857385037213,
+  "trainable_parameters": {
+    "lora_and_rows": 39936,
+    "day56_full": 124442880
+  },
+  "lora_fact_output": "\nPunjab.",
+  "lora_fact_stopped": true,
+  "generations": [
+    {
+      "prompt": "Hi",
+      "day56_full": null,
+      "lora": "\nHi!",
+      "lora_stopped": true
+    },
+    {
+      "prompt": "What is Python?",
+      "day56_full": null,
+      "lora": "\nPython.",
+      "lora_stopped": true
+    },
+    {
+      "prompt": "What is 5 + 3?",
+      "day56_full": null,
+      "lora": "\n4",
+      "lora_stopped": true
+    },
+    {
+      "prompt": "What is the capital of Pakistan?",
+      "day56_full": null,
+      "lora": "\nPunjab.",
+      "lora_stopped": true
+    },
+    {
+      "prompt": "Return an empty response.",
+      "day56_full": null,
+      "lora": "",
+      "lora_stopped": true
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "rank": 1,
+  "alpha": 0.01,
+  "scale": 0.01,
+  "learning_rate": 5e-05,
+  "decision": "Keep rank 1 and scale 0.01; match Day 56's learning rate and update budget.",
+  "answer_loss_improvement_nats_per_token": [
+    0.0,
+    0.2
+  ],
+  "expected_comparison": "LoRA's best answer loss will remain above the full fine-tune's.",
+  "checkpoint_selection": "Lowest validation answer_loss among completed epochs."
+}
